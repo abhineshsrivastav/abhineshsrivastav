@@ -1,24 +1,6 @@
 
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhineshsrivastav&layout=compact&theme=tokyonight" height="165" alt="Top Languages"/>
 
-<br/><br/>
-
-<!-- GitHub Streak -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhineshsrivastav&theme=tokyonight" width="70%" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhineshsrivastav&theme=tokyo-night" width="100%" alt="Activity Graph"/>
-
-<br/><br/>
-
-<!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,50:0F2942,100:0A1120&height=120&section=footer" width="100%" alt="Footer Banner"/>
-
-</div>
-7a60b83b9/)type=waving&color=0:0A1120,50:0F2942,100:00D2FF&height=210&section=header&text=Abhinesh%20Srivastava&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descAlignY=62&descSize=18&fontFamily=Outfit&animation=twinkling" width="100%" alt="Abhinesh Srivastava "/>
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/abhineshsrivastav">
