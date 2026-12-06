@@ -1,15 +1,9 @@
 
 <div align="center">
-  <img src="./profile.jpg" 
-       width="180" 
-       height="180" 
-       style="border-radius:50%;"
-       alt="My Profile Photo"/>
+
+<img src="https://raw.githubusercontent.com/abhineshsrivastav/abhineshsrivastav/main/profile.jpg" width="180" alt="Profile Photo">
+
 </div>
-
-
-
-
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/abhineshsrivastav">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=820&lines=DevSecOps+Engineer+%26+Cloud+Solutions+Architect;Multi-Region+Azure+3-Tier+%26+Zero-Trust+Landing+Zone+Architect;Agentic+AI+Orchestrator+%26+MCP+Platform+Builder" alt="Role Titles"/>
