@@ -1,18 +1,4 @@
-<div align="center">
 
-<!-- Waving Gradient Header Banner -->
-
-<div align="center">
-
-<!-- GitHub Trophies -->
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=abhineshsrivastav&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%" alt="GitHub Trophies"/>
-</a>
-
-<br/><br/>
-
-<!-- GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=abhineshsrivastav&show_icons=true&theme=tokyonight" height="165" alt="GitHub Stats"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhineshsrivastav&layout=compact&theme=tokyonight" height="165" alt="Top Languages"/>
 
